@@ -15,7 +15,7 @@
     * [Environments OpenAi Gym](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Reinforcement-Learning#environments-openai-gym)
     * [Ressources](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Reinforcement-Learning#ressources)
     * [Troubleshooting with Gym-Ignition](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Reinforcement-Learning#troubleshooting-with-gym-ignition)
-* [Simulators](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Simulator)
+* [Simulator](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Simulator)
     * [Github repositories](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Simulator#github-repositories)
     * [Ressources](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Simulator#ressources)
     * [Tutorials](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki/Simulator#tutorials)
