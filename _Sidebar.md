@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/isabelleysseric/SNOW-sim_internship_H22/wiki)
+* [Home](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki)
     * [Introduction](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki#introduction)
     * [Definition](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki#definition)
     * [Candidate simulators](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki#candidate-simulators)
