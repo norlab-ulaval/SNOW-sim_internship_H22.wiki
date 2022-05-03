@@ -286,24 +286,3 @@ source .bashrc
 ```
 
 <br/>
-
-```diff 
-- PROBLEM ... : ...  
-```  
-
-[Link](...)  
-
-**Problem**: 
-
-```shell
-
-```
-
-**Solution**:  
-
-```shell
- 
-```
-
-<br/>
-
