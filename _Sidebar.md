@@ -34,3 +34,6 @@
     * [Tutorials](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Docker#tutorials)
     * [Instructions](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Docker#instructions)
     * [Troubleshooting for Docker](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Docker#troubleshooting-for-docker)
+* [Report](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Report)
+    * [Github repositories](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Report#github-repositories)
+    * [Stages](https://github.com/norlab-ulaval/SNOW-sim_internship_H22/wiki/Report#stages)
