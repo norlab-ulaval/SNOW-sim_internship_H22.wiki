@@ -24,6 +24,8 @@ And below you will find a section for troubleshooting with the installation of G
 
 ## Articles on RL
 
+*RL: Reinforcement Learning
+
 - [Learning to walk in minutes using massively parallel Deep Reinforcement learning](https://arxiv.org/abs/2109.11978) (30 Oct 2021) by Nikita Rudin, David Hoeller, Philipp Reist, Marco Hutter
 - [Sim-to-Real transfer in Deep Reinforcement Learning for robotics: a survey](https://arxiv.org/abs/2009.13303) (8 Jul 2021) by Wenshuai Zhao, Jorge Peña Queralta, Tomi Westerlund 
 - [Benchmarking Deep Reinforcement Learning for continous control](https://arxiv.org/abs/1604.06778) (27 May 2016) by Yan Duan, Xi Chen, Rein Houthooft, John Schulman, Pieter Abbeel
